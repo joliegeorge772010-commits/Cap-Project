@@ -1,0 +1,150 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+ .navbar {
+  background-color: #E4A3A3;
+  border-bottom: 1px solid #ece3e2;
+  padding: 16px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.drop-icon {
+  width: 24px;
+  height: 32px;
+  background: var(--accent);
+  border-radius: 50% 50% 50% 50% / 65% 65% 35% 35%;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateY(2px);
+}
+
+.drop-icon::before,
+.drop-icon::after {
+  content: "";
+  position: absolute;
+  background: #ffffff;
+  border-radius: 2px;
+  top: 58%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.drop-icon::before {
+  width: 10px;
+  height: 2.5px;
+}
+
+.drop-icon::after {
+  width: 2.5px;
+  height: 10px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-muted);
+  font-weight: 500;
+  font-size: 0.98rem;
+  padding: 8px 18px;
+  border-radius: 999px;
+  transition: 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.nav-links a.active {
+  background: var(--accent);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.login-btn {
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: 0.2s ease;
+  background-color: #A91F24;
+}
+
+.login-btn:hover {
+  background: white;
+  color: #A91F24;
+}
+.drop-icon{
+    background-color: #A91F24;
+}
+/* #hea{
+    margin-top: 100px;
+} */
+#herosection{
+  margin-top: 100px;
+}
+#hhhspan{
+    color: #841319;
+}
+h1{
+    font-size: 70px;
+}
+h3{
+    font-size: 45px;
+}
+#pr{
+    font-size: 30px;
+}
+#bu{
+    background-color: #A91F24;
+    color: white;
+    border-radius: 20px;
+    /* padding: 20px 20px; */
+    border: none;
+    padding: 10px 30px;
+    margin: 10px 30px;
+    font-size: 20px;
+    box-shadow: 0 10px 20px rgba(190, 117, 132, 0.579);}
+#inst{
+    margin: 0px 18px;
+}
+/* footer{
+    background-color: #E4A3A3;
+    padding: 5px;
+    text-align: center;
+    line-height: 15px;
+} */
+
+header{
+    margin: 100px;
+}
+#bu:hover{
+  background-color: #6a080d;
+}
