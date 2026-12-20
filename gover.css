@@ -167,6 +167,9 @@
             color: white;
         }
 
+        #se{
+            margin-top: 100px;
+        }
         /* Map Card */
         .map-card {
             background: #fbdce4;

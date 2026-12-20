@@ -108,7 +108,10 @@
     margin-top: 100px;
 } */
 #herosection{
-  margin-top: 100px;
+  margin-top: 50px;
+  /* margin-left: 100px; */
+  margin-right: 200px;
+  width: 850px;
 }
 #hhhspan{
     color: #841319;
@@ -143,7 +146,7 @@ h3{
 } */
 
 header{
-    margin: 100px;
+    margin: 70px 50px;
 }
 #bu:hover{
   background-color: #6a080d;
