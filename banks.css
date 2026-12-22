@@ -84,7 +84,7 @@ body {
 }
 
 .nav-links a:hover {
-  color: var(--accent);
+  color: #a06464;
   background: var(--accent-soft);
 }
 
@@ -109,8 +109,9 @@ body {
   background: white;
   color: #A91F24;
 }
-.drop-icon{
-    background-color: #A91F24;
+
+.drop-icon {
+  background-color: #A91F24;
 }
 
 
@@ -199,7 +200,7 @@ body {
   background: #ad7171;
 }
 
-  
+
 .cards-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -237,7 +238,7 @@ body {
 .details-btn {
   display: inline-block;
   text-decoration: none;
-  background:#A91F24 ;
+  background: #A91F24;
   color: white;
   border-radius: 10px;
   padding: 10px 22px;

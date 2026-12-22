@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,95 +13,90 @@
 
 <body>
 
-<!-- Navbar -->
-<nav class="navbar">
-    <a href="#" class="brand">
-      <span class="drop-icon" aria-hidden="true"></span>
-      <span>BloodLink</span>
-    </a>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="#" class="brand">
+            <span class="drop-icon" aria-hidden="true"></span>
+            <span>BloodLink</span>
+        </a>
 
-    <nav aria-label="Main Navigation">
-      <ul class="nav-links">
-        <li><a href="index.html" >Home</a></li>
-        <li><a href="governorates.html" class="active">Governorates</a></li>
-        <li><a href="bloodBank.html">Blood Banks</a></li>
-        <li><a href="hospital.html">Hospitals</a></li>
-      </ul>
+        <nav aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="governorates.html" class="active">Governorates</a></li>
+                <li><a href="bloodBank.html">Blood Banks</a></li>
+                <li><a href="hospital.html">Hospitals</a></li>
+            </ul>
+        </nav>
+
+        <a href="login.html" class="login-btn">Login</a>
     </nav>
 
-    <a href="login.html" class="login-btn">Login</a>
-  </nav>
 
 
+    <!-- Main Section -->
+    <section class="main-section" id="se">
 
-<!-- Main Section -->
-<section class="main-section" id="se">
+        <div class="container-fluid">
 
-    <div class="container-fluid">
+            <div class="row g-4">
 
-        <div class="row g-4">
+                <!-- Form -->
+                <div class="col-lg-6">
 
-            <!-- Form -->
-            <div class="col-lg-6">
+                    <div class="form-card">
 
-                <div class="form-card">
+                        <h1>
+                            Select Your
+                            <br>
+                            <span>Governorate</span>
+                        </h1>
 
-                    <h1>
-                        Select Your
-                        <br>
-                        <span>Governorate</span>
-                    </h1>
+                        <form>
 
-                    <form>
+                            <input type="text" class="form-control" placeholder="Full Name" required>
 
-                        <input type="text"
-                            class="form-control"
-                            placeholder="Full Name"
-                            required>
+                            <select class="form-select" required>
 
-                        <select class="form-select" required>
+                                <option value="" selected disabled>
+                                    Governorate
+                                </option>
 
-                            <option value="" selected disabled>
-                                Governorate
-                            </option>
+                                <option>Cairo</option>
+                                <option>Giza</option>
+                                <option>Alexandria</option>
+                                <option>Gharbia</option>
+                                <option>Monufia</option>
+                                <option>Dakahlia</option>
+                                <option>Qalyubia</option>
+                                <option>Sharkia</option>
+                                <option>Beheira</option>
+                                <option>Other</option>
 
-                            <option>Cairo</option>
-                            <option>Giza</option>
-                            <option>Alexandria</option>
-                            <option>Gharbia</option>
-                            <option>Monufia</option>
-                            <option>Dakahlia</option>
-                            <option>Qalyubia</option>
-                            <option>Sharkia</option>
-                            <option>Beheira</option>
-                            <option>Other</option>
+                            </select>
 
-                        </select>
+                            <input type="number" class="form-control" placeholder="Phone Number" required>
 
-                        <input type="number"
-                            class="form-control"
-                            placeholder="Phone Number"
-                            required>
+                            <button type="submit" class="continue-btn">
+                                Continue
+                            </button>
 
-                        <button type="submit"
-                            class="continue-btn">
-                            Continue
-                        </button>
+                        </form>
 
-                    </form>
+                    </div>
 
                 </div>
 
-            </div>
 
+                <!-- Egypt Map -->
+                <div class="col-lg-6">
 
-            <!-- Egypt Map -->
-            <div class="col-lg-6">
+                    <div class="map-card">
 
-                <div class="map-card">
+                        <img src="urban-city-logistics-route-map-with-3d-red-pinpoint-marker-desgin_1017-63963.avif"
+                            alt="Egypt Governorates Map">
 
-                    <img src="urban-city-logistics-route-map-with-3d-red-pinpoint-marker-desgin_1017-63963.avif"
-                        alt="Egypt Governorates Map">
+                    </div>
 
                 </div>
 
@@ -108,12 +104,11 @@
 
         </div>
 
-    </div>
-
-</section>
+    </section>
 
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
+
 </html>
